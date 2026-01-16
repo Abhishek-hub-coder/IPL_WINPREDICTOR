@@ -55,7 +55,7 @@ const MatchForm = () => {
 
         {/* Main Form UI */}
         <form onSubmit={formik.handleSubmit} className="grid grid-cols-1 gap-4">
-          
+
           {/* Team A Dropdown */}
           <div>
             <label className="font-medium">Team A</label>
@@ -208,3 +208,4 @@ const MatchForm = () => {
 };
 
 export default MatchForm;
+
